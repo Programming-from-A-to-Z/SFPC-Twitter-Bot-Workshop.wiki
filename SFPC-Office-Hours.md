@@ -1,4 +1,4 @@
 ### Tuesday, August 2
 * 12:30pm -- Carmen
 * 12:45pm -- name
-* 1:00pm -- name
+* 1:00pm -- helene
